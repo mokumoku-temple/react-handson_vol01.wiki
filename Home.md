@@ -27,7 +27,7 @@ CSSは`react-like-button/src/App.css`を編集します。
 今回のCSSは下記リンクにあるデザインを参考にしました。
 http://stackoverflow.com/questions/23333010/how-to-draw-the-of-likes-bubble-like-what-is-on-the-right-side-of-the-facebook
 
-```
+```css
 .container {
   font-family: helvetica, arial, 'hiragino kaku gothic pro', meiryo, 'ms pgothic', sans-serif;
   font-size: 11px;
