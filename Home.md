@@ -14,7 +14,7 @@
   </head>
   <body>
     <h1>Reactハンズオン</h1>
-    <div id="root"></div> //ここにJSを出力する
+    <div id="root"></div>
   </body>
 </html>
 ```
